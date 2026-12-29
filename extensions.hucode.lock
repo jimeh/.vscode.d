@@ -1,6 +1,6 @@
 # hucode Extensions
-# Generated on Thu Dec 24 11:49:08 AM UTC 2026
-# Version: 0.0.107 (9e495fefa242a619492e727b8885f0099c8506ea)
+# Generated on Tue Dec 29 10:55:44 GMT 2026
+# Version: 0.0.108 (66dafaa7e07201b02266eafa212459aeb9522db8)
 
 arturodent.command-alias@0.7.1
 astro-build.astro-vscode@2.17.7
@@ -15,12 +15,12 @@ davidanson.vscode-markdownlint@0.63.1
 dbaeumer.vscode-eslint@3.0.34
 deerawan.vscode-faker@2.0.0
 dnut.rewrap-revived@18.3.0
-drblury.protobuf-vsc@1.6.33
+drblury.protobuf-vsc@1.6.34
 editorconfig.editorconfig@0.18.2
 elijah-potter.harper@3.3.0
 exiasr.hadolint@1.2.0
 github.vscode-github-actions@0.32.3
-github.vscode-pull-request-github@0.174.0
+github.vscode-pull-request-github@0.188.0
 golang.go@0.60.0
 hashicorp.hcl@0.6.0
 hashicorp.terraform@2.40.1
@@ -36,7 +36,7 @@ karunamurti.haml@1.4.1
 letrieu.expand-region@0.1.4
 m4ns0ur.base64@1.0.0
 mads-hartmann.bash-ide-vscode@1.43.2
-mermaidchart.vscode-mermaid-chart@2.8.3
+mermaidchart.vscode-mermaid-chart@2.8.5
 mhutchie.git-graph@1.30.0
 ms-azuretools.vscode-containers@2.5.3
 ms-python.debugpy@2026.6.0
@@ -54,7 +54,7 @@ redhat.vscode-yaml@2.0.0
 remcohaszing.vscode-mdxlint@1.2.0
 repreng.csv@1.5.2
 romanpeshkov.vscode-text-tables@0.1.5
-rust-lang.rust-analyzer@0.3.3162
+rust-lang.rust-analyzer@0.3.3170
 shopify.ruby-extensions-pack@0.1.14
 shopify.ruby-lsp@0.10.9
 sidneys1.gitconfig@2.0.1
@@ -64,10 +64,10 @@ sumneko.lua@3.19.4
 swellaby.workspace-config-plus@0.2.5
 tamasfe.even-better-toml@0.21.2
 tuttieee.emacs-mcx@0.111.11
-typescriptteam.native-preview@1.0.1
-typespec.typespec-vscode@1.17.0
+typescriptteam.native-preview@1.1.0
+typespec.typespec-vscode@1.19.0
 tyriar.sort-lines@1.12.0
-unifiedjs.vscode-mdx@2.0.2
+unifiedjs.vscode-mdx@2.0.3
 viktorzetterstrom.non-breaking-space-highlighter@0.0.3
 wenhoujx.swiper@2.1.2
 zhuangtongfa.material-theme@3.20.7
